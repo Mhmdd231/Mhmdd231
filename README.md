@@ -4,7 +4,7 @@
 ![Java](https://img.shields.io/badge/Java-Developer-orange)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black)
 
-# Hi, I'm Mohammad Ahmad 👋
+# Hi, I'm Mohamad Said 👋
 
 ## Backend Developer | Full Stack Developer
 
