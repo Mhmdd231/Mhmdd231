@@ -1,15 +1,16 @@
 ![Python](https://img.shields.io/badge/Python-Developer-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
+![Laravel](https://img.shields.io/badge/Laravel-PHP-red)
 ![Java](https://img.shields.io/badge/Java-Developer-orange)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black)
 
-# Hi, I'm Mohammad 👋
+# Hi, I'm Mohammad Ahmad 👋
 
-## Software Developer | Backend & Full Stack Developer
+## Backend Developer | Full Stack Developer
 
-I am a Computer Science graduate passionate about building backend systems, APIs, and web applications.
+Computer Science graduate focused on building backend systems, REST APIs, and database-driven web applications.
 
-I enjoy solving problems, learning new technologies, and creating clean and efficient software solutions.
+I enjoy designing clean software solutions, solving programming problems, and developing practical applications using modern technologies.
 
 ---
 
@@ -22,23 +23,22 @@ I enjoy solving problems, learning new technologies, and creating clean and effi
 - PHP
 - C++
 
-### Backend
+### Backend Development
 - FastAPI
 - Laravel
 - Flask
 - REST APIs
 
-### Frontend
+### Frontend Development
 - HTML
 - CSS
 - JavaScript
-- React (Beginner)
 
-### Database
+### Databases
 - MySQL
 - SQLite
 
-### Tools
+### Tools & Environment
 - Git & GitHub
 - Linux
 - VS Code
@@ -47,23 +47,25 @@ I enjoy solving problems, learning new technologies, and creating clean and effi
 
 ## 📌 Featured Projects
 
-### FastAPI Comments API
-A backend API for processing comments, cleaning text data, and storing results using SQLite.
+### 🚀 FastAPI Comments API
+A backend REST API built with FastAPI for processing comments, cleaning text data, and storing processed chunks using SQLite.
 
-### Steelina - Accessories Management System
-A full-stack inventory and e-commerce management system.
+### 🛒 PHP Mini Store Management System
+A PHP and MySQL-based store management system with product APIs and order management.
 
-### Mini Store Management System
-A PHP and MySQL-based product and order management system.
+### 🏧 Python ATM Simulator
+A console-based Python application demonstrating basic banking operations and programming fundamentals.
 
 ---
 
 ## 📫 Contact
 
-Email: Hamoudy.saayed@gmail.com
+📧 Email: Hamoudy.saayed@gmail.com
 
-Location: Lebanon
+🌍 Location: Lebanon
+
+💼 Open to: Backend Developer / Full Stack Developer opportunities
 
 ---
 
-⭐ Always learning and building new projects.
+⭐ Building software projects and improving my development skills.
